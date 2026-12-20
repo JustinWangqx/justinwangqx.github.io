@@ -1,0 +1,528 @@
+window.bank = {
+ "modules": {
+  "Mathematics-1": {
+   "name": "Mathematics 1",
+   "prefix": "M1",
+   "topics": {}
+  },
+  "Mathematics-2": {
+   "name": "Mathematics 2",
+   "prefix": "M2",
+   "topics": {
+    "MM8.1": "Graphs of common functions",
+    "MM8.2": "Graph transformations",
+    "MM8.4": "Quadratic graphs",
+    "MM8.5": "Shapes of graphs",
+    "MM8.6": "Intersections with the axes",
+    "MM8.7": "Graphs and equations"
+   }
+  },
+  "Physics": {
+   "name": "Physics",
+   "prefix": "PHY",
+   "topics": {}
+  }
+ },
+ "notes": [
+  {
+   "id": "M2-002",
+   "added": "2026-12-21",
+   "sequence": 2,
+   "folder": "Mathematics-2",
+   "title": "三次曲线的另一个驻点",
+   "tags": [
+    "Stationary points",
+    "Repeated roots",
+    "Differentiation"
+   ],
+   "topic": "MM8.5",
+   "status": "skipped",
+   "answer": "A",
+   "number": "Q3",
+   "source": "m2-284",
+   "Question": [
+    "The diagram shows the curve $y=x^3+px^2+qx$, where $p$ and $q$ are constants. The curve passes through the origin and touches the $x$-axis at $x=3$.",
+    "What are the coordinates of the other stationary point of the curve?"
+   ],
+   "Options": [
+    [
+     "A",
+     "$(1,\\;4)$"
+    ],
+    [
+     "B",
+     "$(1,\\;0)$"
+    ],
+    [
+     "C",
+     "$(1,\\;6)$"
+    ],
+    [
+     "D",
+     "$(2,\\;2)$"
+    ],
+    [
+     "E",
+     "$(2,\\;4)$"
+    ],
+    [
+     "F",
+     "$(3,\\;0)$"
+    ],
+    [
+     "G",
+     "$\\left(\\frac{3}{2},\\;\\frac{27}{8}\\right)$"
+    ]
+   ],
+   "alt": "三次曲线穿过原点，在 x = 3 处与横轴相切。",
+   "graph": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22420%22%20height%3D%22270%22%20viewBox%3D%220%200%20420%20270%22%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%23172923%22%20stroke-width%3D%222.5%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M8%20181H404l-9%20-5m9%205l-9%205M84%20261V14l-5%209m5%20-9l5%209%22%20stroke-width%3D%221.8%22%2F%3E%3Ctext%20x%3D%2264%22%20y%3D%2220%22%20fill%3D%22%23172923%22%20stroke%3D%22none%22%20font-family%3D%22Times%20New%20Roman%2Cserif%22%20font-style%3D%22italic%22%20font-size%3D%2220%22%3Ey%3C%2Ftext%3E%3Ctext%20x%3D%22400%22%20y%3D%22203%22%20fill%3D%22%23172923%22%20stroke%3D%22none%22%20font-family%3D%22Times%20New%20Roman%2Cserif%22%20font-style%3D%22italic%22%20font-size%3D%2220%22%3Ex%3C%2Ftext%3E%3Cpath%20d%3D%22M68.04%2C254.57%20C176.47%2C-310.64%20284.89%2C500.59%20393.32%2C22.57%22%20%2F%3E%3Ccircle%20cx%3D%2284%22%20cy%3D%22181%22%20r%3D%224%22%20fill%3D%22%23172923%22%2F%3E%3Ccircle%20cx%3D%22312%22%20cy%3D%22181%22%20r%3D%224%22%20fill%3D%22%23172923%22%2F%3E%3Ctext%20x%3D%2256%22%20y%3D%22201%22%20fill%3D%22%23172923%22%20stroke%3D%22none%22%20font-family%3D%22Times%20New%20Roman%2Cserif%22%20font-style%3D%22italic%22%20font-size%3D%2220%22%3EO%3C%2Ftext%3E%3Ctext%20x%3D%22307%22%20y%3D%22204%22%20fill%3D%22%23172923%22%20stroke%3D%22none%22%20font-family%3D%22Times%20New%20Roman%2Cserif%22%20font-style%3D%22italic%22%20font-size%3D%2220%22%3E3%3C%2Ftext%3E%3C%2Fg%3E%3C%2Fsvg%3E"
+  },
+  {
+   "id": "M2-003",
+   "added": "2026-12-21",
+   "sequence": 3,
+   "folder": "Mathematics-2",
+   "title": "圆与反比例曲线围出的四边形",
+   "tags": [
+    "Symmetry",
+    "Circle",
+    "Reciprocal function",
+    "Area",
+    "MM8.7"
+   ],
+   "topic": "MM8.1",
+   "status": "skipped",
+   "answer": "D",
+   "number": "Q8",
+   "source": "m2-420",
+   "Question": [
+    "The curve $y=\\frac{1}{x}$ meets the circle $x^2+y^2=4$ at four points.",
+    "Those four points are the vertices of a quadrilateral.",
+    "What is the exact area of the quadrilateral?"
+   ],
+   "Options": [
+    [
+     "A",
+     "$4$"
+    ],
+    [
+     "B",
+     "$2\\sqrt{3}$"
+    ],
+    [
+     "C",
+     "$2\\sqrt{6}$"
+    ],
+    [
+     "D",
+     "$4\\sqrt{3}$"
+    ],
+    [
+     "E",
+     "$6$"
+    ]
+   ],
+   "alt": "圆与双曲线有四个交点，虚线依次连接四点形成四边形。",
+   "graph": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22376%22%20height%3D%22336%22%20viewBox%3D%220%200%20376%20336%22%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%23172923%22%20stroke-width%3D%222.5%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M8%20168H360l-9%20-5m9%205l-9%205M184%20327V14l-5%209m5%20-9l5%209%22%20stroke-width%3D%221.8%22%2F%3E%3Ctext%20x%3D%22164%22%20y%3D%2220%22%20fill%3D%22%23172923%22%20stroke%3D%22none%22%20font-family%3D%22Times%20New%20Roman%2Cserif%22%20font-style%3D%22italic%22%20font-size%3D%2220%22%3Ey%3C%2Ftext%3E%3Ctext%20x%3D%22356%22%20y%3D%22190%22%20fill%3D%22%23172923%22%20stroke%3D%22none%22%20font-family%3D%22Times%20New%20Roman%2Cserif%22%20font-style%3D%22italic%22%20font-size%3D%2220%22%3Ex%3C%2Ftext%3E%3Ccircle%20cx%3D%22184%22%20cy%3D%22168%22%20r%3D%22106%22%20fill%3D%22none%22%2F%3E%3Cpath%20d%3D%22M286.39%2C140.57L211.43%2C65.61L81.61%2C195.43L156.57%2C270.39Z%22%20stroke-dasharray%3D%227%207%22%20stroke-width%3D%222%22%2F%3E%3Cpath%20d%3D%22M203.08%2C20.78L203.67%2C25.21L204.28%2C29.51L204.91%2C33.68L205.56%2C37.73L206.23%2C41.65L206.92%2C45.46L207.63%2C49.15L208.37%2C52.73L209.12%2C56.2L209.91%2C59.57L210.71%2C62.83L211.54%2C66L212.39%2C69.07L213.28%2C72.05L214.18%2C74.94L215.12%2C77.74L216.09%2C80.46L217.09%2C83.1L218.11%2C85.65L219.17%2C88.13L220.26%2C90.54L221.39%2C92.87L222.55%2C95.14L223.75%2C97.33L224.98%2C99.46L226.25%2C101.52L227.57%2C103.52L228.92%2C105.47L230.31%2C107.35L231.75%2C109.18L233.24%2C110.95L234.76%2C112.67L236.34%2C114.33L237.97%2C115.95L239.64%2C117.52L241.37%2C119.04L243.15%2C120.51L244.99%2C121.94L246.88%2C123.33L248.83%2C124.67L250.85%2C125.98L252.92%2C127.24L255.06%2C128.47L257.27%2C129.66L259.55%2C130.82L261.89%2C131.94L264.31%2C133.02L266.8%2C134.08L269.38%2C135.1L272.03%2C136.09L274.76%2C137.05L277.58%2C137.98L280.48%2C138.89L283.48%2C139.76L286.57%2C140.61L289.75%2C141.44L293.04%2C142.24L296.42%2C143.01L299.92%2C143.77L303.52%2C144.5L307.23%2C145.2L311.05%2C145.89L315%2C146.56L319.07%2C147.2L323.26%2C147.83L327.58%2C148.44L332.04%2C149.03L336.64%2C149.6%22%20%2F%3E%3Cpath%20d%3D%22M164.92%2C315.22L164.33%2C310.79L163.72%2C306.49L163.09%2C302.32L162.44%2C298.27L161.77%2C294.35L161.08%2C290.54L160.37%2C286.85L159.63%2C283.27L158.88%2C279.8L158.09%2C276.43L157.29%2C273.17L156.46%2C270L155.61%2C266.93L154.72%2C263.95L153.82%2C261.06L152.88%2C258.26L151.91%2C255.54L150.91%2C252.9L149.89%2C250.35L148.83%2C247.87L147.74%2C245.46L146.61%2C243.13L145.45%2C240.86L144.25%2C238.67L143.02%2C236.54L141.75%2C234.48L140.43%2C232.48L139.08%2C230.53L137.69%2C228.65L136.25%2C226.82L134.76%2C225.05L133.24%2C223.33L131.66%2C221.67L130.03%2C220.05L128.36%2C218.48L126.63%2C216.96L124.85%2C215.49L123.01%2C214.06L121.12%2C212.67L119.17%2C211.33L117.15%2C210.02L115.08%2C208.76L112.94%2C207.53L110.73%2C206.34L108.45%2C205.18L106.11%2C204.06L103.69%2C202.98L101.2%2C201.92L98.62%2C200.9L95.97%2C199.91L93.24%2C198.95L90.42%2C198.02L87.52%2C197.11L84.52%2C196.24L81.43%2C195.39L78.25%2C194.56L74.96%2C193.76L71.58%2C192.99L68.08%2C192.23L64.48%2C191.5L60.77%2C190.8L56.95%2C190.11L53%2C189.44L48.93%2C188.8L44.74%2C188.17L40.42%2C187.56L35.96%2C186.97L31.36%2C186.4%22%20%2F%3E%3Ccircle%20cx%3D%22286.39%22%20cy%3D%22140.57%22%20r%3D%224%22%20fill%3D%22%23172923%22%2F%3E%3Ccircle%20cx%3D%22211.43%22%20cy%3D%2265.61%22%20r%3D%224%22%20fill%3D%22%23172923%22%2F%3E%3Ccircle%20cx%3D%2281.61%22%20cy%3D%22195.43%22%20r%3D%224%22%20fill%3D%22%23172923%22%2F%3E%3Ccircle%20cx%3D%22156.57%22%20cy%3D%22270.39%22%20r%3D%224%22%20fill%3D%22%23172923%22%2F%3E%3Ctext%20x%3D%22298%22%20y%3D%22128%22%20fill%3D%22%23172923%22%20stroke%3D%22none%22%20font-family%3D%22Times%20New%20Roman%2Cserif%22%20font-style%3D%22italic%22%20font-size%3D%2220%22%3Ey%20%3D%201%2Fx%3C%2Ftext%3E%3C%2Fg%3E%3C%2Fsvg%3E"
+  },
+  {
+   "id": "M2-005",
+   "added": "2026-12-21",
+   "sequence": 5,
+   "folder": "Mathematics-2",
+   "title": "抛物线截距与直角条件",
+   "tags": [
+    "Vieta's formulas",
+    "Perpendicular lines",
+    "Intercepts",
+    "MM8.6"
+   ],
+   "topic": "MM8.4",
+   "status": "skipped",
+   "answer": "F",
+   "number": "Q15",
+   "source": "m2-418",
+   "difficulty": "hard",
+   "Question": [
+    "The curve $y=ax^2+bx+c$, where $a$, $b$ and $c$ are non-zero constants, crosses the $x$-axis at two distinct points $A$ and $B$, and crosses the $y$-axis at $C$.",
+    "Angle $ACB$ is a right angle.",
+    "What is the value of $ac$?"
+   ],
+   "Options": [
+    [
+     "A",
+     "$-2$"
+    ],
+    [
+     "B",
+     "$-\\frac{1}{2}$"
+    ],
+    [
+     "C",
+     "$\\frac{1}{2}$"
+    ],
+    [
+     "D",
+     "$1$"
+    ],
+    [
+     "E",
+     "$2$"
+    ],
+    [
+     "F",
+     "$-1$"
+    ],
+    [
+     "G",
+     "It depends on $b$ as well."
+    ]
+   ],
+   "alt": "抛物线在 A、B 两点与横轴相交，在 C 点与纵轴相交，AC 垂直于 BC。",
+   "graph": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22380%22%20height%3D%22310%22%20viewBox%3D%220%200%20380%20310%22%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%23172923%22%20stroke-width%3D%222.5%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M8%20148H364l-9%20-5m9%205l-9%205M245%20301V14l-5%209m5%20-9l5%209%22%20stroke-width%3D%221.8%22%2F%3E%3Ctext%20x%3D%22225%22%20y%3D%2220%22%20fill%3D%22%23172923%22%20stroke%3D%22none%22%20font-family%3D%22Times%20New%20Roman%2Cserif%22%20font-style%3D%22italic%22%20font-size%3D%2220%22%3Ey%3C%2Ftext%3E%3Ctext%20x%3D%22360%22%20y%3D%22170%22%20fill%3D%22%23172923%22%20stroke%3D%22none%22%20font-family%3D%22Times%20New%20Roman%2Cserif%22%20font-style%3D%22italic%22%20font-size%3D%2220%22%3Ex%3C%2Ftext%3E%3Cpath%20d%3D%22M27.5%2C17.5%20C129%2C372.75%20230.5%2C372.75%20332%2C17.5%22%20%2F%3E%3Cpath%20d%3D%22M71%2C148L245%2C235L288.5%2C148%22%20stroke-width%3D%222%22%2F%3E%3Cpath%20d%3D%22M227.6%2C226.3L236.3%2C208.9L253.7%2C217.6%22%20stroke-width%3D%221.8%22%2F%3E%3Ccircle%20cx%3D%2271%22%20cy%3D%22148%22%20r%3D%224%22%20fill%3D%22%23172923%22%2F%3E%3Ccircle%20cx%3D%22288.5%22%20cy%3D%22148%22%20r%3D%224%22%20fill%3D%22%23172923%22%2F%3E%3Ccircle%20cx%3D%22245%22%20cy%3D%22235%22%20r%3D%224%22%20fill%3D%22%23172923%22%2F%3E%3Ctext%20x%3D%2248%22%20y%3D%22169%22%20fill%3D%22%23172923%22%20stroke%3D%22none%22%20font-family%3D%22Times%20New%20Roman%2Cserif%22%20font-style%3D%22italic%22%20font-size%3D%2220%22%3EA%3C%2Ftext%3E%3Ctext%20x%3D%22297.5%22%20y%3D%22169%22%20fill%3D%22%23172923%22%20stroke%3D%22none%22%20font-family%3D%22Times%20New%20Roman%2Cserif%22%20font-style%3D%22italic%22%20font-size%3D%2220%22%3EB%3C%2Ftext%3E%3Ctext%20x%3D%22255%22%20y%3D%22253%22%20fill%3D%22%23172923%22%20stroke%3D%22none%22%20font-family%3D%22Times%20New%20Roman%2Cserif%22%20font-style%3D%22italic%22%20font-size%3D%2220%22%3EC%3C%2Ftext%3E%3C%2Fg%3E%3C%2Fsvg%3E"
+  },
+  {
+   "id": "M2-006",
+   "added": "2026-12-21",
+   "sequence": 6,
+   "folder": "Mathematics-2",
+   "title": "直线与三次曲线的三个交点",
+   "tags": [
+    "Discriminant",
+    "Distinct roots",
+    "Cubic",
+    "MM8.6"
+   ],
+   "topic": "MM8.7",
+   "status": "skipped",
+   "answer": "G",
+   "number": "Q16",
+   "source": "m2-207",
+   "difficulty": "hard",
+   "clipped": true,
+   "Question": [
+    "The line $y=mx$ intersects the curve $y=x^3-3x^2+4x$ at three distinct points.",
+    "What is the complete set of values of $m$?"
+   ],
+   "Options": [
+    [
+     "A",
+     "$m<\\frac{7}{4}$"
+    ],
+    [
+     "B",
+     "$m>0,\\;m\\ne4$"
+    ],
+    [
+     "C",
+     "$m\\ge\\frac{7}{4}$"
+    ],
+    [
+     "D",
+     "$m>\\frac{7}{4}$"
+    ],
+    [
+     "E",
+     "$m>4$"
+    ],
+    [
+     "F",
+     "all values of $m$"
+    ],
+    [
+     "G",
+     "$m>\\frac{7}{4},\\;m\\ne4$"
+    ]
+   ]
+  },
+  {
+   "id": "M2-001",
+   "added": "2026-12-21",
+   "sequence": 1,
+   "folder": "Mathematics-2",
+   "title": "余弦曲线的伸缩与平移",
+   "tags": [
+    "Transformations",
+    "Trigonometry",
+    "Phase shift"
+   ],
+   "topic": "MM8.2",
+   "inferred": true,
+   "status": "wrong",
+   "answer": "H",
+   "clipped": true,
+   "Question": [
+    "The curve $y=\\cos x$ is stretched by a scale factor of $\\frac{1}{3}$ parallel to the $x$-axis and then translated by $\\frac{\\pi}{6}$ in the negative $x$-direction.",
+    "What is the equation of the new curve?"
+   ],
+   "Options": [
+    [
+     "A",
+     "$y=\\cos\\left(\\frac{x}{3}-\\frac{\\pi}{6}\\right)$"
+    ],
+    [
+     "B",
+     "$y=\\cos\\left(\\frac{x}{3}+\\frac{\\pi}{6}\\right)$"
+    ],
+    [
+     "C",
+     "$y=\\cos\\left(\\frac{x}{3}-\\frac{\\pi}{18}\\right)$"
+    ],
+    [
+     "D",
+     "$y=\\cos\\left(\\frac{x}{3}+\\frac{\\pi}{18}\\right)$"
+    ],
+    [
+     "E",
+     "$y=\\cos\\left(3x-\\frac{\\pi}{6}\\right)$"
+    ],
+    [
+     "F",
+     "$y=\\cos\\left(3x+\\frac{\\pi}{6}\\right)$"
+    ],
+    [
+     "G",
+     "$y=\\cos\\left(3x-\\frac{\\pi}{2}\\right)$"
+    ],
+    [
+     "H",
+     "$y=\\cos\\left(3x+\\frac{\\pi}{2}\\right)$"
+    ]
+   ]
+  },
+  {
+   "id": "M2-004",
+   "added": "2026-12-21",
+   "sequence": 4,
+   "folder": "Mathematics-2",
+   "title": "绝对值方程的实根个数",
+   "tags": [
+    "Modulus",
+    "Turning points",
+    "Cubic",
+    "MM8.1",
+    "MM8.6"
+   ],
+   "topic": "MM8.7",
+   "inferred": true,
+   "status": "wrong",
+   "answer": "D",
+   "Question": [
+    "The diagram shows the curve $y=x^3-3x$, which has turning points at $(-1,2)$ and $(1,-2)$.",
+    "How many real solutions does the equation $|x^3-3x|=1$ have?"
+   ],
+   "Options": [
+    [
+     "A",
+     "$2$"
+    ],
+    [
+     "B",
+     "$3$"
+    ],
+    [
+     "C",
+     "$4$"
+    ],
+    [
+     "D",
+     "$6$"
+    ],
+    [
+     "E",
+     "$8$"
+    ]
+   ],
+   "alt": "三次曲线的极大点为 (−1, 2)，极小点为 (1, −2)。",
+   "graph": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22400%22%20height%3D%22304%22%20viewBox%3D%220%200%20400%20304%22%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%23172923%22%20stroke-width%3D%222.5%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M8%20151H384l-9%20-5m9%205l-9%205M200%20295V14l-5%209m5%20-9l5%209%22%20stroke-width%3D%221.8%22%2F%3E%3Ctext%20x%3D%22180%22%20y%3D%2220%22%20fill%3D%22%23172923%22%20stroke%3D%22none%22%20font-family%3D%22Times%20New%20Roman%2Cserif%22%20font-style%3D%22italic%22%20font-size%3D%2220%22%3Ey%3C%2Ftext%3E%3Ctext%20x%3D%22380%22%20y%3D%22173%22%20fill%3D%22%23172923%22%20stroke%3D%22none%22%20font-family%3D%22Times%20New%20Roman%2Cserif%22%20font-style%3D%22italic%22%20font-size%3D%2220%22%3Ex%3C%2Ftext%3E%3Cpath%20d%3D%22M41.38%2C286.78%20C147.13%2C-421.5%20252.87%2C723.5%20358.62%2C15.22%22%20%2F%3E%3Ccircle%20cx%3D%22123%22%20cy%3D%2245%22%20r%3D%224%22%20fill%3D%22%23172923%22%2F%3E%3Ccircle%20cx%3D%22277%22%20cy%3D%22257%22%20r%3D%224%22%20fill%3D%22%23172923%22%2F%3E%3Ctext%20x%3D%2277%22%20y%3D%2231%22%20fill%3D%22%23172923%22%20stroke%3D%22none%22%20font-family%3D%22Times%20New%20Roman%2Cserif%22%20font-style%3D%22italic%22%20font-size%3D%2220%22%3E(%E2%88%921%2C%202)%3C%2Ftext%3E%3Ctext%20x%3D%22259%22%20y%3D%22283%22%20fill%3D%22%23172923%22%20stroke%3D%22none%22%20font-family%3D%22Times%20New%20Roman%2Cserif%22%20font-style%3D%22italic%22%20font-size%3D%2220%22%3E(1%2C%20%E2%88%922)%3C%2Ftext%3E%3C%2Fg%3E%3C%2Fsvg%3E"
+  },
+  {
+   "id": "M2-007",
+   "added": "2026-12-21",
+   "sequence": 7,
+   "folder": "Mathematics-2",
+   "title": "由顶点和两根间距求二次项系数",
+   "tags": [
+    "Vertex form",
+    "Symmetry",
+    "Root separation"
+   ],
+   "topic": "MM8.4",
+   "status": "wrong",
+   "answer": "D",
+   "number": "Q18",
+   "source": "m2-145",
+   "clipped": true,
+   "Question": [
+    "The curve $y=a(x+b)^2+c$ has its vertex at $(3,-5)$.",
+    "The two points where the curve crosses the $x$-axis are exactly $8$ apart.",
+    "Find the value of $a$."
+   ],
+   "Options": [
+    [
+     "A",
+     "$\\frac{5}{64}$"
+    ],
+    [
+     "B",
+     "$\\frac{5}{8}$"
+    ],
+    [
+     "C",
+     "$-\\frac{5}{16}$"
+    ],
+    [
+     "D",
+     "$\\frac{5}{16}$"
+    ],
+    [
+     "E",
+     "$\\frac{5}{4}$"
+    ],
+    [
+     "F",
+     "$\\frac{16}{5}$"
+    ]
+   ]
+  },
+  {
+   "id": "M2-008",
+   "added": "2026-12-21",
+   "sequence": 8,
+   "folder": "Mathematics-2",
+   "title": "三次方程有三个不同实根的条件",
+   "tags": [
+    "Cubic",
+    "Turning points",
+    "Distinct roots",
+    "MM8.5"
+   ],
+   "topic": "MM8.6",
+   "status": "wrong",
+   "answer": "G",
+   "number": "Q22",
+   "source": "m2-184",
+   "clipped": true,
+   "Question": [
+    "The equation $x^3-3x^2+k=0$ has three distinct real roots.",
+    "What is the complete set of possible values of $k$?"
+   ],
+   "Options": [
+    [
+     "A",
+     "$-4<k<0$"
+    ],
+    [
+     "B",
+     "$0<k<2$"
+    ],
+    [
+     "C",
+     "$-2<k<2$"
+    ],
+    [
+     "D",
+     "$-4<k<4$"
+    ],
+    [
+     "E",
+     "$k<0$ or $k>4$"
+    ],
+    [
+     "F",
+     "$k>4$"
+    ],
+    [
+     "G",
+     "$0<k<4$"
+    ],
+    [
+     "H",
+     "$k<-4$ or $k>0$"
+    ]
+   ]
+  }
+ ],
+ "formulas": {
+  "$y=x^3+px^2+qx$": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>y</mi><mo>=</mo><msup><mi>x</mi><mn>3</mn></msup><mo>+</mo><mi>p</mi><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mi>q</mi><mi>x</mi></mrow><annotation encoding=\"application/x-tex\">y=x^3+px^2+qx</annotation></semantics></math></span>",
+  "$p$": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>p</mi></mrow><annotation encoding=\"application/x-tex\">p</annotation></semantics></math></span>",
+  "$q$": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>q</mi></mrow><annotation encoding=\"application/x-tex\">q</annotation></semantics></math></span>",
+  "$x$": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>x</mi></mrow><annotation encoding=\"application/x-tex\">x</annotation></semantics></math></span>",
+  "$x=3$": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>x</mi><mo>=</mo><mn>3</mn></mrow><annotation encoding=\"application/x-tex\">x=3</annotation></semantics></math></span>",
+  "$(1,\\;4)$": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo stretchy=\"false\">(</mo><mn>1</mn><mo separator=\"true\">,</mo><mtext>  </mtext><mn>4</mn><mo stretchy=\"false\">)</mo></mrow><annotation encoding=\"application/x-tex\">(1,\\;4)</annotation></semantics></math></span>",
+  "$(1,\\;0)$": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo stretchy=\"false\">(</mo><mn>1</mn><mo separator=\"true\">,</mo><mtext>  </mtext><mn>0</mn><mo stretchy=\"false\">)</mo></mrow><annotation encoding=\"application/x-tex\">(1,\\;0)</annotation></semantics></math></span>",
+  "$(1,\\;6)$": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo stretchy=\"false\">(</mo><mn>1</mn><mo separator=\"true\">,</mo><mtext>  </mtext><mn>6</mn><mo stretchy=\"false\">)</mo></mrow><annotation encoding=\"application/x-tex\">(1,\\;6)</annotation></semantics></math></span>",
+  "$(2,\\;2)$": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo stretchy=\"false\">(</mo><mn>2</mn><mo separator=\"true\">,</mo><mtext>  </mtext><mn>2</mn><mo stretchy=\"false\">)</mo></mrow><annotation encoding=\"application/x-tex\">(2,\\;2)</annotation></semantics></math></span>",
+  "$(2,\\;4)$": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo stretchy=\"false\">(</mo><mn>2</mn><mo separator=\"true\">,</mo><mtext>  </mtext><mn>4</mn><mo stretchy=\"false\">)</mo></mrow><annotation encoding=\"application/x-tex\">(2,\\;4)</annotation></semantics></math></span>",
+  "$(3,\\;0)$": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo stretchy=\"false\">(</mo><mn>3</mn><mo separator=\"true\">,</mo><mtext>  </mtext><mn>0</mn><mo stretchy=\"false\">)</mo></mrow><annotation encoding=\"application/x-tex\">(3,\\;0)</annotation></semantics></math></span>",
+  "$\\left(\\frac{3}{2},\\;\\frac{27}{8}\\right)$": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo fence=\"true\">(</mo><mfrac><mn>3</mn><mn>2</mn></mfrac><mo separator=\"true\">,</mo><mtext>  </mtext><mfrac><mn>27</mn><mn>8</mn></mfrac><mo fence=\"true\">)</mo></mrow><annotation encoding=\"application/x-tex\">\\left(\\frac{3}{2},\\;\\frac{27}{8}\\right)</annotation></semantics></math></span>",
+  "$y=\\frac{1}{x}$": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>y</mi><mo>=</mo><mfrac><mn>1</mn><mi>x</mi></mfrac></mrow><annotation encoding=\"application/x-tex\">y=\\frac{1}{x}</annotation></semantics></math></span>",
+  "$x^2+y^2=4$": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><msup><mi>y</mi><mn>2</mn></msup><mo>=</mo><mn>4</mn></mrow><annotation encoding=\"application/x-tex\">x^2+y^2=4</annotation></semantics></math></span>",
+  "$4$": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>4</mn></mrow><annotation encoding=\"application/x-tex\">4</annotation></semantics></math></span>",
+  "$2\\sqrt{3}$": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>2</mn><msqrt><mn>3</mn></msqrt></mrow><annotation encoding=\"application/x-tex\">2\\sqrt{3}</annotation></semantics></math></span>",
+  "$2\\sqrt{6}$": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>2</mn><msqrt><mn>6</mn></msqrt></mrow><annotation encoding=\"application/x-tex\">2\\sqrt{6}</annotation></semantics></math></span>",
+  "$4\\sqrt{3}$": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>4</mn><msqrt><mn>3</mn></msqrt></mrow><annotation encoding=\"application/x-tex\">4\\sqrt{3}</annotation></semantics></math></span>",
+  "$6$": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>6</mn></mrow><annotation encoding=\"application/x-tex\">6</annotation></semantics></math></span>",
+  "$y=ax^2+bx+c$": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>y</mi><mo>=</mo><mi>a</mi><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mi>b</mi><mi>x</mi><mo>+</mo><mi>c</mi></mrow><annotation encoding=\"application/x-tex\">y=ax^2+bx+c</annotation></semantics></math></span>",
+  "$a$": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>a</mi></mrow><annotation encoding=\"application/x-tex\">a</annotation></semantics></math></span>",
+  "$b$": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>b</mi></mrow><annotation encoding=\"application/x-tex\">b</annotation></semantics></math></span>",
+  "$c$": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>c</mi></mrow><annotation encoding=\"application/x-tex\">c</annotation></semantics></math></span>",
+  "$A$": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>A</mi></mrow><annotation encoding=\"application/x-tex\">A</annotation></semantics></math></span>",
+  "$B$": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>B</mi></mrow><annotation encoding=\"application/x-tex\">B</annotation></semantics></math></span>",
+  "$y$": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>y</mi></mrow><annotation encoding=\"application/x-tex\">y</annotation></semantics></math></span>",
+  "$C$": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>C</mi></mrow><annotation encoding=\"application/x-tex\">C</annotation></semantics></math></span>",
+  "$ACB$": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>A</mi><mi>C</mi><mi>B</mi></mrow><annotation encoding=\"application/x-tex\">ACB</annotation></semantics></math></span>",
+  "$ac$": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>a</mi><mi>c</mi></mrow><annotation encoding=\"application/x-tex\">ac</annotation></semantics></math></span>",
+  "$-2$": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo>−</mo><mn>2</mn></mrow><annotation encoding=\"application/x-tex\">-2</annotation></semantics></math></span>",
+  "$-\\frac{1}{2}$": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo>−</mo><mfrac><mn>1</mn><mn>2</mn></mfrac></mrow><annotation encoding=\"application/x-tex\">-\\frac{1}{2}</annotation></semantics></math></span>",
+  "$\\frac{1}{2}$": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mfrac><mn>1</mn><mn>2</mn></mfrac></mrow><annotation encoding=\"application/x-tex\">\\frac{1}{2}</annotation></semantics></math></span>",
+  "$1$": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">1</annotation></semantics></math></span>",
+  "$2$": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>2</mn></mrow><annotation encoding=\"application/x-tex\">2</annotation></semantics></math></span>",
+  "$-1$": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo>−</mo><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">-1</annotation></semantics></math></span>",
+  "$y=mx$": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>y</mi><mo>=</mo><mi>m</mi><mi>x</mi></mrow><annotation encoding=\"application/x-tex\">y=mx</annotation></semantics></math></span>",
+  "$y=x^3-3x^2+4x$": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>y</mi><mo>=</mo><msup><mi>x</mi><mn>3</mn></msup><mo>−</mo><mn>3</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>4</mn><mi>x</mi></mrow><annotation encoding=\"application/x-tex\">y=x^3-3x^2+4x</annotation></semantics></math></span>",
+  "$m$": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>m</mi></mrow><annotation encoding=\"application/x-tex\">m</annotation></semantics></math></span>",
+  "$m<\\frac{7}{4}$": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>m</mi><mo>&lt;</mo><mfrac><mn>7</mn><mn>4</mn></mfrac></mrow><annotation encoding=\"application/x-tex\">m&lt;\\frac{7}{4}</annotation></semantics></math></span>",
+  "$m>0,\\;m\\ne4$": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>m</mi><mo>&gt;</mo><mn>0</mn><mo separator=\"true\">,</mo><mtext>  </mtext><mi>m</mi><mo mathvariant=\"normal\">≠</mo><mn>4</mn></mrow><annotation encoding=\"application/x-tex\">m&gt;0,\\;m\\ne4</annotation></semantics></math></span>",
+  "$m\\ge\\frac{7}{4}$": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>m</mi><mo>≥</mo><mfrac><mn>7</mn><mn>4</mn></mfrac></mrow><annotation encoding=\"application/x-tex\">m\\ge\\frac{7}{4}</annotation></semantics></math></span>",
+  "$m>\\frac{7}{4}$": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>m</mi><mo>&gt;</mo><mfrac><mn>7</mn><mn>4</mn></mfrac></mrow><annotation encoding=\"application/x-tex\">m&gt;\\frac{7}{4}</annotation></semantics></math></span>",
+  "$m>4$": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>m</mi><mo>&gt;</mo><mn>4</mn></mrow><annotation encoding=\"application/x-tex\">m&gt;4</annotation></semantics></math></span>",
+  "$m>\\frac{7}{4},\\;m\\ne4$": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>m</mi><mo>&gt;</mo><mfrac><mn>7</mn><mn>4</mn></mfrac><mo separator=\"true\">,</mo><mtext>  </mtext><mi>m</mi><mo mathvariant=\"normal\">≠</mo><mn>4</mn></mrow><annotation encoding=\"application/x-tex\">m&gt;\\frac{7}{4},\\;m\\ne4</annotation></semantics></math></span>",
+  "$y=\\cos x$": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>y</mi><mo>=</mo><mi>cos</mi><mo>⁡</mo><mi>x</mi></mrow><annotation encoding=\"application/x-tex\">y=\\cos x</annotation></semantics></math></span>",
+  "$\\frac{1}{3}$": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mfrac><mn>1</mn><mn>3</mn></mfrac></mrow><annotation encoding=\"application/x-tex\">\\frac{1}{3}</annotation></semantics></math></span>",
+  "$\\frac{\\pi}{6}$": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mfrac><mi>π</mi><mn>6</mn></mfrac></mrow><annotation encoding=\"application/x-tex\">\\frac{\\pi}{6}</annotation></semantics></math></span>",
+  "$y=\\cos\\left(\\frac{x}{3}-\\frac{\\pi}{6}\\right)$": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>y</mi><mo>=</mo><mi>cos</mi><mo>⁡</mo><mrow><mo fence=\"true\">(</mo><mfrac><mi>x</mi><mn>3</mn></mfrac><mo>−</mo><mfrac><mi>π</mi><mn>6</mn></mfrac><mo fence=\"true\">)</mo></mrow></mrow><annotation encoding=\"application/x-tex\">y=\\cos\\left(\\frac{x}{3}-\\frac{\\pi}{6}\\right)</annotation></semantics></math></span>",
+  "$y=\\cos\\left(\\frac{x}{3}+\\frac{\\pi}{6}\\right)$": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>y</mi><mo>=</mo><mi>cos</mi><mo>⁡</mo><mrow><mo fence=\"true\">(</mo><mfrac><mi>x</mi><mn>3</mn></mfrac><mo>+</mo><mfrac><mi>π</mi><mn>6</mn></mfrac><mo fence=\"true\">)</mo></mrow></mrow><annotation encoding=\"application/x-tex\">y=\\cos\\left(\\frac{x}{3}+\\frac{\\pi}{6}\\right)</annotation></semantics></math></span>",
+  "$y=\\cos\\left(\\frac{x}{3}-\\frac{\\pi}{18}\\right)$": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>y</mi><mo>=</mo><mi>cos</mi><mo>⁡</mo><mrow><mo fence=\"true\">(</mo><mfrac><mi>x</mi><mn>3</mn></mfrac><mo>−</mo><mfrac><mi>π</mi><mn>18</mn></mfrac><mo fence=\"true\">)</mo></mrow></mrow><annotation encoding=\"application/x-tex\">y=\\cos\\left(\\frac{x}{3}-\\frac{\\pi}{18}\\right)</annotation></semantics></math></span>",
+  "$y=\\cos\\left(\\frac{x}{3}+\\frac{\\pi}{18}\\right)$": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>y</mi><mo>=</mo><mi>cos</mi><mo>⁡</mo><mrow><mo fence=\"true\">(</mo><mfrac><mi>x</mi><mn>3</mn></mfrac><mo>+</mo><mfrac><mi>π</mi><mn>18</mn></mfrac><mo fence=\"true\">)</mo></mrow></mrow><annotation encoding=\"application/x-tex\">y=\\cos\\left(\\frac{x}{3}+\\frac{\\pi}{18}\\right)</annotation></semantics></math></span>",
+  "$y=\\cos\\left(3x-\\frac{\\pi}{6}\\right)$": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>y</mi><mo>=</mo><mi>cos</mi><mo>⁡</mo><mrow><mo fence=\"true\">(</mo><mn>3</mn><mi>x</mi><mo>−</mo><mfrac><mi>π</mi><mn>6</mn></mfrac><mo fence=\"true\">)</mo></mrow></mrow><annotation encoding=\"application/x-tex\">y=\\cos\\left(3x-\\frac{\\pi}{6}\\right)</annotation></semantics></math></span>",
+  "$y=\\cos\\left(3x+\\frac{\\pi}{6}\\right)$": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>y</mi><mo>=</mo><mi>cos</mi><mo>⁡</mo><mrow><mo fence=\"true\">(</mo><mn>3</mn><mi>x</mi><mo>+</mo><mfrac><mi>π</mi><mn>6</mn></mfrac><mo fence=\"true\">)</mo></mrow></mrow><annotation encoding=\"application/x-tex\">y=\\cos\\left(3x+\\frac{\\pi}{6}\\right)</annotation></semantics></math></span>",
+  "$y=\\cos\\left(3x-\\frac{\\pi}{2}\\right)$": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>y</mi><mo>=</mo><mi>cos</mi><mo>⁡</mo><mrow><mo fence=\"true\">(</mo><mn>3</mn><mi>x</mi><mo>−</mo><mfrac><mi>π</mi><mn>2</mn></mfrac><mo fence=\"true\">)</mo></mrow></mrow><annotation encoding=\"application/x-tex\">y=\\cos\\left(3x-\\frac{\\pi}{2}\\right)</annotation></semantics></math></span>",
+  "$y=\\cos\\left(3x+\\frac{\\pi}{2}\\right)$": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>y</mi><mo>=</mo><mi>cos</mi><mo>⁡</mo><mrow><mo fence=\"true\">(</mo><mn>3</mn><mi>x</mi><mo>+</mo><mfrac><mi>π</mi><mn>2</mn></mfrac><mo fence=\"true\">)</mo></mrow></mrow><annotation encoding=\"application/x-tex\">y=\\cos\\left(3x+\\frac{\\pi}{2}\\right)</annotation></semantics></math></span>",
+  "$y=x^3-3x$": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>y</mi><mo>=</mo><msup><mi>x</mi><mn>3</mn></msup><mo>−</mo><mn>3</mn><mi>x</mi></mrow><annotation encoding=\"application/x-tex\">y=x^3-3x</annotation></semantics></math></span>",
+  "$(-1,2)$": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo stretchy=\"false\">(</mo><mo>−</mo><mn>1</mn><mo separator=\"true\">,</mo><mn>2</mn><mo stretchy=\"false\">)</mo></mrow><annotation encoding=\"application/x-tex\">(-1,2)</annotation></semantics></math></span>",
+  "$(1,-2)$": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo stretchy=\"false\">(</mo><mn>1</mn><mo separator=\"true\">,</mo><mo>−</mo><mn>2</mn><mo stretchy=\"false\">)</mo></mrow><annotation encoding=\"application/x-tex\">(1,-2)</annotation></semantics></math></span>",
+  "$|x^3-3x|=1$": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi mathvariant=\"normal\">∣</mi><msup><mi>x</mi><mn>3</mn></msup><mo>−</mo><mn>3</mn><mi>x</mi><mi mathvariant=\"normal\">∣</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">|x^3-3x|=1</annotation></semantics></math></span>",
+  "$3$": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>3</mn></mrow><annotation encoding=\"application/x-tex\">3</annotation></semantics></math></span>",
+  "$8$": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>8</mn></mrow><annotation encoding=\"application/x-tex\">8</annotation></semantics></math></span>",
+  "$y=a(x+b)^2+c$": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>y</mi><mo>=</mo><mi>a</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo>+</mo><mi>b</mi><msup><mo stretchy=\"false\">)</mo><mn>2</mn></msup><mo>+</mo><mi>c</mi></mrow><annotation encoding=\"application/x-tex\">y=a(x+b)^2+c</annotation></semantics></math></span>",
+  "$(3,-5)$": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo stretchy=\"false\">(</mo><mn>3</mn><mo separator=\"true\">,</mo><mo>−</mo><mn>5</mn><mo stretchy=\"false\">)</mo></mrow><annotation encoding=\"application/x-tex\">(3,-5)</annotation></semantics></math></span>",
+  "$\\frac{5}{64}$": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mfrac><mn>5</mn><mn>64</mn></mfrac></mrow><annotation encoding=\"application/x-tex\">\\frac{5}{64}</annotation></semantics></math></span>",
+  "$\\frac{5}{8}$": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mfrac><mn>5</mn><mn>8</mn></mfrac></mrow><annotation encoding=\"application/x-tex\">\\frac{5}{8}</annotation></semantics></math></span>",
+  "$-\\frac{5}{16}$": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo>−</mo><mfrac><mn>5</mn><mn>16</mn></mfrac></mrow><annotation encoding=\"application/x-tex\">-\\frac{5}{16}</annotation></semantics></math></span>",
+  "$\\frac{5}{16}$": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mfrac><mn>5</mn><mn>16</mn></mfrac></mrow><annotation encoding=\"application/x-tex\">\\frac{5}{16}</annotation></semantics></math></span>",
+  "$\\frac{5}{4}$": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mfrac><mn>5</mn><mn>4</mn></mfrac></mrow><annotation encoding=\"application/x-tex\">\\frac{5}{4}</annotation></semantics></math></span>",
+  "$\\frac{16}{5}$": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mfrac><mn>16</mn><mn>5</mn></mfrac></mrow><annotation encoding=\"application/x-tex\">\\frac{16}{5}</annotation></semantics></math></span>",
+  "$x^3-3x^2+k=0$": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msup><mi>x</mi><mn>3</mn></msup><mo>−</mo><mn>3</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mi>k</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">x^3-3x^2+k=0</annotation></semantics></math></span>",
+  "$k$": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>k</mi></mrow><annotation encoding=\"application/x-tex\">k</annotation></semantics></math></span>",
+  "$-4<k<0$": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo>−</mo><mn>4</mn><mo>&lt;</mo><mi>k</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">-4&lt;k&lt;0</annotation></semantics></math></span>",
+  "$0<k<2$": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>0</mn><mo>&lt;</mo><mi>k</mi><mo>&lt;</mo><mn>2</mn></mrow><annotation encoding=\"application/x-tex\">0&lt;k&lt;2</annotation></semantics></math></span>",
+  "$-2<k<2$": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo>−</mo><mn>2</mn><mo>&lt;</mo><mi>k</mi><mo>&lt;</mo><mn>2</mn></mrow><annotation encoding=\"application/x-tex\">-2&lt;k&lt;2</annotation></semantics></math></span>",
+  "$-4<k<4$": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo>−</mo><mn>4</mn><mo>&lt;</mo><mi>k</mi><mo>&lt;</mo><mn>4</mn></mrow><annotation encoding=\"application/x-tex\">-4&lt;k&lt;4</annotation></semantics></math></span>",
+  "$k<0$": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>k</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">k&lt;0</annotation></semantics></math></span>",
+  "$k>4$": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>k</mi><mo>&gt;</mo><mn>4</mn></mrow><annotation encoding=\"application/x-tex\">k&gt;4</annotation></semantics></math></span>",
+  "$0<k<4$": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>0</mn><mo>&lt;</mo><mi>k</mi><mo>&lt;</mo><mn>4</mn></mrow><annotation encoding=\"application/x-tex\">0&lt;k&lt;4</annotation></semantics></math></span>",
+  "$k<-4$": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>k</mi><mo>&lt;</mo><mo>−</mo><mn>4</mn></mrow><annotation encoding=\"application/x-tex\">k&lt;-4</annotation></semantics></math></span>",
+  "$k>0$": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>k</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">k&gt;0</annotation></semantics></math></span>"
+ }
+};

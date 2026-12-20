@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>ESAT · 错题集</title>
+<link rel="stylesheet" href="site/style.css">
+<script defer src="site/data.js"></script>
+<script defer src="site/app.js"></script>
+</head>
+<body>
+<svg aria-hidden="true" style="display:none" xmlns="http://www.w3.org/2000/svg">
+<symbol id="book" viewBox="0 0 24 24"><path d="M12 6C9 4 5 4 2 4v15c4 0 7 0 10 2 3-2 6-2 10-2V4c-3 0-7 0-10 2Zm0 0v15"/></symbol>
+<symbol id="search" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></symbol>
+<symbol id="print" viewBox="0 0 24 24"><path d="M6 9V3h12v6M6 17H2v-7a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v7h-4M6 14h12v7H6zm12-3h1"/></symbol>
+<symbol id="layers" viewBox="0 0 24 24"><path d="m2 7 10-5 10 5-10 5zM2 12l10 5 10-5M2 17l10 5 10-5"/></symbol>
+<symbol id="down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+<symbol id="skip" viewBox="0 0 24 24"><path d="m5 5 10 7-10 7zM19 5v14"/></symbol>
+<symbol id="wrong" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m9 9 6 6m0-6-6 6"/></symbol>
+<symbol id="time" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+<symbol id="photo" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="9" cy="9" r="1.5"/><path d="m4 18 5-5 3 3 5-6 4 5"/></symbol>
+<symbol id="pin" viewBox="0 0 24 24"><path d="M6 3h12m-10 0v7l-4 5h16l-4-5V3m-4 12v7"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+<symbol id="zoom" viewBox="0 0 24 24"><path d="M4 10V4h6m4 0h6v6M4 14v6h6m4 0h6v-6"/></symbol>
+</svg>
+<header><div class="bar wrap">
+<a href="./index.html" class="logo"><svg viewBox="0 0 36 36" width="36" height="36" fill="none"><rect width="36" height="36" rx="10" fill="#e1f6c6"/><path d="M6 10q6-1 12 3 6-4 12-3v15q-7-1-12 3-5-4-12-3z" fill="#154c40"/><path d="M18 13v15" stroke="#e1f6c6" stroke-width="1.5"/><path d="M10 8q4 0 8 3 4-3 8-3" stroke="#154c40" stroke-width="1.5"/></svg>ESAT<span>错题集</span></a>
+<label class="searchbox"><svg class="icon"><use href="#search"/></svg><input type="search" id="query" aria-label="搜索" placeholder="搜索题目、考点或题号"><kbd>⌘ K</kbd></label>
+<button id="printBtn" title="选择导出内容"><svg class="icon"><use href="#print"/></svg>导出 PDF <span id="count">0</span></button>
+</div></header>
+<div class="wrap layout">
+<aside>
+<h2>导览</h2>
+<nav id="order">
+<button data-order="priority" aria-pressed="true"><svg class="icon"><use href="#pin"/></svg>跳过优先</button>
+<button data-order="oldest" aria-pressed="false"><svg class="icon"><use href="#time"/></svg>按收录时间</button>
+</nav>
+<h2>科目与考点</h2>
+<nav id="tree"></nav>
+<section class="jump"><h2>题目速览</h2><div id="jump"></div></section>
+<a class="ref" href="https://uat-wp.s3.eu-west-2.amazonaws.com/wp-content/uploads/2024/05/03165424/ESAT_Content_Specification.pdf#page=45" target="_blank" rel="noopener">ESAT 2026/27 考纲 ↗</a>
+</aside>
+<main>
+<section class="toolbar"><div class="title"><h1 id="heading">全部题目</h1><button class="prior" id="direction" hidden></button></div><div id="filters"></div></section>
+<div id="mobile"><select id="selectTopic" aria-label="科目与考点"></select></div>
+<div class="selection"><label><input type="checkbox" id="allRows">全选当前结果</label><span id="summary"></span><button id="clear" hidden>清空勾选</button></div>
+<div id="result" aria-live="polite" class="sr"></div>
+<div id="list"></div>
+<footer>题目、选项和作答记录来自原图，仅收录截图中可辨认的内容。</footer>
+</main></div>
+<dialog id="export">
+<div class="dialogbar"><strong>导出 PDF</strong><button id="cancel" aria-label="关闭导出"><svg class="icon"><use href="#close"/></svg></button></div>
+<div class="exportBody">
+<p id="selectionInfo"></p><div id="exportItems"></div>
+<label><input type="checkbox" id="withKey">在末页附答案</label>
+<p class="hint">在打印窗口选择「存储为 PDF」或直接打印。</p>
+<button id="confirm">继续打印</button>
+</div>
+</dialog>
+<section id="paper"></section>
+<dialog id="viewer"><div class="dialogbar"><strong id="caption"></strong><a id="original" target="_blank" rel="noopener">单独打开原图 ↗</a><button id="closeBtn" aria-label="关闭"><svg class="icon"><use href="#close"/></svg></button></div><div id="media"></div></dialog>
+<noscript>请启用 JavaScript 查看错题集。</noscript>
+</body></html>

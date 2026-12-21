@@ -9,6 +9,7 @@ window.bank = {
    "name": "Mathematics 2",
    "prefix": "M2",
    "topics": {
+    "MM4.6": "Trig equations",
     "MM8.1": "Graphs of common functions",
     "MM8.2": "Graph transformations",
     "MM8.4": "Quadratic graphs",
@@ -26,7 +27,7 @@ window.bank = {
  "notes": [
   {
    "id": "M2-002",
-   "added": "2026-12-21",
+   "added": "2026-12-21 02:00",
    "sequence": 2,
    "folder": "Mathematics-2",
    "title": "三次曲线的另一个驻点",
@@ -79,7 +80,7 @@ window.bank = {
   },
   {
    "id": "M2-003",
-   "added": "2026-12-21",
+   "added": "2026-12-21 02:00",
    "sequence": 3,
    "folder": "Mathematics-2",
    "title": "圆与反比例曲线围出的四边形",
@@ -127,7 +128,7 @@ window.bank = {
   },
   {
    "id": "M2-005",
-   "added": "2026-12-21",
+   "added": "2026-12-21 02:00",
    "sequence": 5,
    "folder": "Mathematics-2",
    "title": "抛物线截距与直角条件",
@@ -183,7 +184,7 @@ window.bank = {
   },
   {
    "id": "M2-006",
-   "added": "2026-12-21",
+   "added": "2026-12-21 02:00",
    "sequence": 6,
    "folder": "Mathematics-2",
    "title": "直线与三次曲线的三个交点",
@@ -237,7 +238,7 @@ window.bank = {
   },
   {
    "id": "M2-001",
-   "added": "2026-12-21",
+   "added": "2026-12-21 02:00",
    "sequence": 1,
    "folder": "Mathematics-2",
    "title": "余弦曲线的伸缩与平移",
@@ -292,7 +293,7 @@ window.bank = {
   },
   {
    "id": "M2-004",
-   "added": "2026-12-21",
+   "added": "2026-12-21 02:00",
    "sequence": 4,
    "folder": "Mathematics-2",
    "title": "绝对值方程的实根个数",
@@ -338,7 +339,7 @@ window.bank = {
   },
   {
    "id": "M2-007",
-   "added": "2026-12-21",
+   "added": "2026-12-21 02:00",
    "sequence": 7,
    "folder": "Mathematics-2",
    "title": "由顶点和两根间距求二次项系数",
@@ -387,7 +388,7 @@ window.bank = {
   },
   {
    "id": "M2-008",
-   "added": "2026-12-21",
+   "added": "2026-12-21 02:00",
    "sequence": 8,
    "folder": "Mathematics-2",
    "title": "三次方程有三个不同实根的条件",
@@ -439,6 +440,203 @@ window.bank = {
     [
      "H",
      "$k<-4$ or $k>0$"
+    ]
+   ]
+  },
+  {
+   "id": "M2-009",
+   "added": "2026-12-21 20:00",
+   "sequence": 9,
+   "folder": "Mathematics-2",
+   "title": "正弦曲线与反比例曲线的交点个数",
+   "tags": [
+    "Graphical solutions",
+    "Symmetry",
+    "三角方程",
+    "偶函数"
+   ],
+   "topic": "MM4.6",
+   "status": "wrong",
+   "answer": "E",
+   "number": "Q2",
+   "source": "m2-234",
+   "Question": [
+    "How many solutions does the equation $2x\\sin x=1$ have for $-\\pi\\le x\\le\\pi$?"
+   ],
+   "Options": [
+    [
+     "A",
+     "$0$"
+    ],
+    [
+     "B",
+     "$1$"
+    ],
+    [
+     "C",
+     "$2$"
+    ],
+    [
+     "D",
+     "$3$"
+    ],
+    [
+     "E",
+     "$4$"
+    ],
+    [
+     "F",
+     "$6$"
+    ]
+   ]
+  },
+  {
+   "id": "M2-010",
+   "added": "2026-12-21 20:00",
+   "sequence": 10,
+   "folder": "Mathematics-2",
+   "title": "含正弦和余弦的三角方程解的个数",
+   "tags": [
+    "Factorisation",
+    "Pythagorean identity",
+    "三角方程",
+    "因式分解"
+   ],
+   "topic": "MM4.6",
+   "status": "wrong",
+   "answer": "E",
+   "number": "Q10",
+   "source": "m2-057",
+   "Question": [
+    "Find the number of solutions of the equation",
+    "$$12\\sin^3 x+8\\cos^2 x\\sin x=9\\sin x$$",
+    "in the range $-2\\pi\\le x\\le 2\\pi$"
+   ],
+   "Options": [
+    [
+     "A",
+     "$5$"
+    ],
+    [
+     "B",
+     "$7$"
+    ],
+    [
+     "C",
+     "$9$"
+    ],
+    [
+     "D",
+     "$11$"
+    ],
+    [
+     "E",
+     "$13$"
+    ],
+    [
+     "F",
+     "$15$"
+    ]
+   ]
+  },
+  {
+   "id": "M2-011",
+   "added": "2026-12-21 20:00",
+   "sequence": 11,
+   "folder": "Mathematics-2",
+   "title": "二倍角正弦平方方程的所有解之和",
+   "tags": [
+    "Double angle",
+    "Periodicity",
+    "Symmetry",
+    "三角方程",
+    "周期"
+   ],
+   "topic": "MM4.6",
+   "status": "wrong",
+   "answer": "E",
+   "number": "Q11",
+   "source": "m2-300",
+   "Question": [
+    "Solve $\\sin^2(2x)=\\frac{3}{4}$ for $0\\le x\\le 2\\pi$.",
+    "What is the sum of all the solutions?"
+   ],
+   "Options": [
+    [
+     "A",
+     "$2\\pi$"
+    ],
+    [
+     "B",
+     "$3\\pi$"
+    ],
+    [
+     "C",
+     "$4\\pi$"
+    ],
+    [
+     "D",
+     "$6\\pi$"
+    ],
+    [
+     "E",
+     "$8\\pi$"
+    ],
+    [
+     "F",
+     "$10\\pi$"
+    ],
+    [
+     "G",
+     "$12\\pi$"
+    ]
+   ]
+  },
+  {
+   "id": "M2-012",
+   "added": "2026-12-21 20:00",
+   "sequence": 12,
+   "folder": "Mathematics-2",
+   "title": "余弦三次方程在闭区间内的解的个数",
+   "tags": [
+    "Cosine",
+    "Factorisation",
+    "Endpoints",
+    "三角方程",
+    "端点"
+   ],
+   "topic": "MM4.6",
+   "status": "wrong",
+   "answer": "D",
+   "number": "Q12",
+   "source": "m2-028",
+   "Question": [
+    "How many solutions of the equation $3\\cos^3\\theta=\\cos\\theta$ lie in the interval $-\\frac{\\pi}{2}\\le\\theta\\le\\pi$?"
+   ],
+   "Options": [
+    [
+     "A",
+     "$2$"
+    ],
+    [
+     "B",
+     "$3$"
+    ],
+    [
+     "C",
+     "$4$"
+    ],
+    [
+     "D",
+     "$5$"
+    ],
+    [
+     "E",
+     "$6$"
+    ],
+    [
+     "F",
+     "$7$"
     ]
    ]
   }
@@ -523,6 +721,28 @@ window.bank = {
   "$k>4$": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>k</mi><mo>&gt;</mo><mn>4</mn></mrow><annotation encoding=\"application/x-tex\">k&gt;4</annotation></semantics></math></span>",
   "$0<k<4$": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>0</mn><mo>&lt;</mo><mi>k</mi><mo>&lt;</mo><mn>4</mn></mrow><annotation encoding=\"application/x-tex\">0&lt;k&lt;4</annotation></semantics></math></span>",
   "$k<-4$": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>k</mi><mo>&lt;</mo><mo>−</mo><mn>4</mn></mrow><annotation encoding=\"application/x-tex\">k&lt;-4</annotation></semantics></math></span>",
-  "$k>0$": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>k</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">k&gt;0</annotation></semantics></math></span>"
+  "$k>0$": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>k</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">k&gt;0</annotation></semantics></math></span>",
+  "$2x\\sin x=1$": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>2</mn><mi>x</mi><mi>sin</mi><mo>⁡</mo><mi>x</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">2x\\sin x=1</annotation></semantics></math></span>",
+  "$-\\pi\\le x\\le\\pi$": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo>−</mo><mi>π</mi><mo>≤</mo><mi>x</mi><mo>≤</mo><mi>π</mi></mrow><annotation encoding=\"application/x-tex\">-\\pi\\le x\\le\\pi</annotation></semantics></math></span>",
+  "$0$": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">0</annotation></semantics></math></span>",
+  "$$12\\sin^3 x+8\\cos^2 x\\sin x=9\\sin x$$": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mn>12</mn><msup><mrow><mi>sin</mi><mo>⁡</mo></mrow><mn>3</mn></msup><mi>x</mi><mo>+</mo><mn>8</mn><msup><mrow><mi>cos</mi><mo>⁡</mo></mrow><mn>2</mn></msup><mi>x</mi><mi>sin</mi><mo>⁡</mo><mi>x</mi><mo>=</mo><mn>9</mn><mi>sin</mi><mo>⁡</mo><mi>x</mi></mrow><annotation encoding=\"application/x-tex\">12\\sin^3 x+8\\cos^2 x\\sin x=9\\sin x</annotation></semantics></math></span>",
+  "$-2\\pi\\le x\\le 2\\pi$": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo>−</mo><mn>2</mn><mi>π</mi><mo>≤</mo><mi>x</mi><mo>≤</mo><mn>2</mn><mi>π</mi></mrow><annotation encoding=\"application/x-tex\">-2\\pi\\le x\\le 2\\pi</annotation></semantics></math></span>",
+  "$5$": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>5</mn></mrow><annotation encoding=\"application/x-tex\">5</annotation></semantics></math></span>",
+  "$7$": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>7</mn></mrow><annotation encoding=\"application/x-tex\">7</annotation></semantics></math></span>",
+  "$9$": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>9</mn></mrow><annotation encoding=\"application/x-tex\">9</annotation></semantics></math></span>",
+  "$11$": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>11</mn></mrow><annotation encoding=\"application/x-tex\">11</annotation></semantics></math></span>",
+  "$13$": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>13</mn></mrow><annotation encoding=\"application/x-tex\">13</annotation></semantics></math></span>",
+  "$15$": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>15</mn></mrow><annotation encoding=\"application/x-tex\">15</annotation></semantics></math></span>",
+  "$\\sin^2(2x)=\\frac{3}{4}$": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msup><mrow><mi>sin</mi><mo>⁡</mo></mrow><mn>2</mn></msup><mo stretchy=\"false\">(</mo><mn>2</mn><mi>x</mi><mo stretchy=\"false\">)</mo><mo>=</mo><mfrac><mn>3</mn><mn>4</mn></mfrac></mrow><annotation encoding=\"application/x-tex\">\\sin^2(2x)=\\frac{3}{4}</annotation></semantics></math></span>",
+  "$0\\le x\\le 2\\pi$": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>0</mn><mo>≤</mo><mi>x</mi><mo>≤</mo><mn>2</mn><mi>π</mi></mrow><annotation encoding=\"application/x-tex\">0\\le x\\le 2\\pi</annotation></semantics></math></span>",
+  "$2\\pi$": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>2</mn><mi>π</mi></mrow><annotation encoding=\"application/x-tex\">2\\pi</annotation></semantics></math></span>",
+  "$3\\pi$": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>3</mn><mi>π</mi></mrow><annotation encoding=\"application/x-tex\">3\\pi</annotation></semantics></math></span>",
+  "$4\\pi$": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>4</mn><mi>π</mi></mrow><annotation encoding=\"application/x-tex\">4\\pi</annotation></semantics></math></span>",
+  "$6\\pi$": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>6</mn><mi>π</mi></mrow><annotation encoding=\"application/x-tex\">6\\pi</annotation></semantics></math></span>",
+  "$8\\pi$": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>8</mn><mi>π</mi></mrow><annotation encoding=\"application/x-tex\">8\\pi</annotation></semantics></math></span>",
+  "$10\\pi$": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>10</mn><mi>π</mi></mrow><annotation encoding=\"application/x-tex\">10\\pi</annotation></semantics></math></span>",
+  "$12\\pi$": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>12</mn><mi>π</mi></mrow><annotation encoding=\"application/x-tex\">12\\pi</annotation></semantics></math></span>",
+  "$3\\cos^3\\theta=\\cos\\theta$": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>3</mn><msup><mrow><mi>cos</mi><mo>⁡</mo></mrow><mn>3</mn></msup><mi>θ</mi><mo>=</mo><mi>cos</mi><mo>⁡</mo><mi>θ</mi></mrow><annotation encoding=\"application/x-tex\">3\\cos^3\\theta=\\cos\\theta</annotation></semantics></math></span>",
+  "$-\\frac{\\pi}{2}\\le\\theta\\le\\pi$": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo>−</mo><mfrac><mi>π</mi><mn>2</mn></mfrac><mo>≤</mo><mi>θ</mi><mo>≤</mo><mi>π</mi></mrow><annotation encoding=\"application/x-tex\">-\\frac{\\pi}{2}\\le\\theta\\le\\pi</annotation></semantics></math></span>"
  }
 };

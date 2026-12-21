@@ -95,17 +95,17 @@ function render(){
   el('jump').innerHTML=rows.map(q=>'<a href="#'+q.id+'" class="'+q.status+'" title="'+states[q.status]+' · '+esc(q.title)+'">'+q.id+'</a>').join('');
   document.querySelector('.jump').hidden=!rows.length;
   el('result').textContent=rows.length+' 道题';
-  let lastDate='';
+  let lastHour='';
   el('list').replaceChildren(...rows.flatMap(q=>{
     const item=document.createElement('article');
     item.id=q.id;
     item.innerHTML=card(q);
     showAnswer(item,q);
-    if(order==='priority'||lastDate===q.added)return [item];
-    lastDate=q.added;
+    if(order==='priority'||lastHour===q.added)return [item];
+    lastHour=q.added;
     const h=document.createElement('h2');
     h.className='date';
-    h.textContent=q.added+' 收录';
+    h.textContent=q.added.slice(0,13)+' 时收录';
     return [h,item];
   }));
   syncPicks();

@@ -21,7 +21,11 @@ window.bank = {
   "Physics": {
    "name": "Physics",
    "prefix": "PHY",
-   "topics": {}
+   "topics": {
+    "P2.3": "The motor effect",
+    "P3.1": "Kinematics",
+    "P6.3": "Optics"
+   }
   }
  },
  "notes": [
@@ -639,6 +643,154 @@ window.bank = {
      "$7$"
     ]
    ]
+  },
+  {
+   "id": "PHY-001",
+   "added": "2026-12-22 16:00",
+   "sequence": 13,
+   "folder": "Physics",
+   "title": "竖直上抛与自由落体同时落地",
+   "tags": [
+    "运动学",
+    "下落高度",
+    "Vertical motion",
+    "Free fall",
+    "Time of flight"
+   ],
+   "topic": "P3.1",
+   "status": "wrong",
+   "answer": "B",
+   "number": "Q17",
+   "source": "ph-106",
+   "Question": [
+    "From ground level, a ball is projected straight up at $30\\,\\mathrm{m\\,s^{-1}}$.",
+    "A second ball is let go from rest at some height above the ground $1.0$ second after the first was launched, and it drops vertically.",
+    "The two balls reach the ground at the same instant.",
+    "How high up was the second ball when it was released?",
+    "(Take $g=10\\,\\mathrm{N\\,kg^{-1}}$ and ignore air resistance.)"
+   ],
+   "Options": [
+    [
+     "A",
+     "$45\\,\\mathrm{m}$"
+    ],
+    [
+     "B",
+     "$125\\,\\mathrm{m}$"
+    ],
+    [
+     "C",
+     "$180\\,\\mathrm{m}$"
+    ],
+    [
+     "D",
+     "$245\\,\\mathrm{m}$"
+    ],
+    [
+     "E",
+     "$405\\,\\mathrm{m}$"
+    ]
+   ]
+  },
+  {
+   "id": "PHY-002",
+   "added": "2026-12-22 16:00",
+   "sequence": 14,
+   "folder": "Physics",
+   "title": "由电流反向前后的天平读数求磁感应强度",
+   "tags": [
+    "磁场",
+    "安培力",
+    "通电导线",
+    "Magnetic force",
+    "Current reversal",
+    "Flux density"
+   ],
+   "topic": "P2.3",
+   "status": "wrong",
+   "answer": "C",
+   "number": "Q19",
+   "source": "ph-065",
+   "Question": [
+    "A permanent U-shaped magnet sits on a balance. Between its poles, at right angles to the horizontal field, a straight horizontal wire $4.0\\,\\mathrm{cm}$ long is clamped so it cannot move.",
+    "With $5.0\\,\\mathrm{A}$ flowing in the wire, the balance reads $305\\,\\mathrm{g}$. Reversing the $5.0\\,\\mathrm{A}$ current makes the reading change to $295\\,\\mathrm{g}$ instead.",
+    "How strong is the magnetic field?",
+    "(Take $g=10\\,\\mathrm{N\\,kg^{-1}}$.)"
+   ],
+   "Options": [
+    [
+     "A",
+     "$0.025\\,\\mathrm{T}$"
+    ],
+    [
+     "B",
+     "$0.050\\,\\mathrm{T}$"
+    ],
+    [
+     "C",
+     "$0.25\\,\\mathrm{T}$"
+    ],
+    [
+     "D",
+     "$0.50\\,\\mathrm{T}$"
+    ],
+    [
+     "E",
+     "$25\\,\\mathrm{T}$"
+    ],
+    [
+     "F",
+     "$50\\,\\mathrm{T}$"
+    ]
+   ]
+  },
+  {
+   "id": "PHY-003",
+   "added": "2026-12-22 16:00",
+   "sequence": 15,
+   "folder": "Physics",
+   "title": "两面平面镜夹角为 30° 时的成像个数",
+   "tags": [
+    "光学",
+    "多次反射",
+    "角平分线",
+    "Plane mirrors",
+    "Multiple reflections"
+   ],
+   "topic": "P6.3",
+   "status": "wrong",
+   "answer": "B",
+   "number": "Q23",
+   "source": "ph-369",
+   "difficulty": "hard",
+   "Question": [
+    "Two plane mirrors, $M_1$ and $M_2$, are hinged along a vertical edge and opened out to an angle of $30^\\circ$. A small bead is placed between them, the same distance from each mirror.",
+    "An observer looks into the mirrors from the open side. How many images of the bead can be seen?"
+   ],
+   "Options": [
+    [
+     "A",
+     "$6$"
+    ],
+    [
+     "B",
+     "$11$"
+    ],
+    [
+     "C",
+     "$12$"
+    ],
+    [
+     "D",
+     "$23$"
+    ],
+    [
+     "E",
+     "$24$"
+    ]
+   ],
+   "alt": "两面平面镜 M₁ 和 M₂ 夹角为 30°，开口向右，小珠位于角平分线上。",
+   "graph": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22580%22%20height%3D%22340%22%20viewBox%3D%220%200%20580%20340%22%3E%0A%20%20%3Cg%20fill%3D%22none%22%20stroke%3D%22%23172923%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%0A%20%20%20%20%3Cpath%20d%3D%22M485%2049.69%20L36%20170%20L485%20290.31%22%20stroke-width%3D%224%22%2F%3E%0A%20%20%20%20%3Cpath%20d%3D%22M126.8%20145.67%20A94%2094%200%200%201%20126.8%20194.33%22%20stroke-width%3D%222%22%2F%3E%0A%20%20%3C%2Fg%3E%0A%20%20%3Ccircle%20cx%3D%22325%22%20cy%3D%22170%22%20r%3D%227%22%20fill%3D%22%23172923%22%2F%3E%0A%20%20%3Cg%20fill%3D%22%23172923%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2224%22%3E%0A%20%20%20%20%3Ctext%20x%3D%22147%22%20y%3D%22178%22%3E30%C2%B0%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22325%22%20y%3D%22215%22%20text-anchor%3D%22middle%22%3Ebead%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22514%22%20y%3D%2248%22%3E%3Ctspan%20font-style%3D%22italic%22%3EM%3C%2Ftspan%3E%3Ctspan%20dy%3D%225%22%20font-size%3D%2217%22%3E1%3C%2Ftspan%3E%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22514%22%20y%3D%22304%22%3E%3Ctspan%20font-style%3D%22italic%22%3EM%3C%2Ftspan%3E%3Ctspan%20dy%3D%225%22%20font-size%3D%2217%22%3E2%3C%2Ftspan%3E%3C%2Ftext%3E%0A%20%20%3C%2Fg%3E%0A%3C%2Fsvg%3E%0A"
   }
  ],
  "formulas": {
@@ -743,6 +895,30 @@ window.bank = {
   "$10\\pi$": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>10</mn><mi>π</mi></mrow><annotation encoding=\"application/x-tex\">10\\pi</annotation></semantics></math></span>",
   "$12\\pi$": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>12</mn><mi>π</mi></mrow><annotation encoding=\"application/x-tex\">12\\pi</annotation></semantics></math></span>",
   "$3\\cos^3\\theta=\\cos\\theta$": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>3</mn><msup><mrow><mi>cos</mi><mo>⁡</mo></mrow><mn>3</mn></msup><mi>θ</mi><mo>=</mo><mi>cos</mi><mo>⁡</mo><mi>θ</mi></mrow><annotation encoding=\"application/x-tex\">3\\cos^3\\theta=\\cos\\theta</annotation></semantics></math></span>",
-  "$-\\frac{\\pi}{2}\\le\\theta\\le\\pi$": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo>−</mo><mfrac><mi>π</mi><mn>2</mn></mfrac><mo>≤</mo><mi>θ</mi><mo>≤</mo><mi>π</mi></mrow><annotation encoding=\"application/x-tex\">-\\frac{\\pi}{2}\\le\\theta\\le\\pi</annotation></semantics></math></span>"
+  "$-\\frac{\\pi}{2}\\le\\theta\\le\\pi$": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo>−</mo><mfrac><mi>π</mi><mn>2</mn></mfrac><mo>≤</mo><mi>θ</mi><mo>≤</mo><mi>π</mi></mrow><annotation encoding=\"application/x-tex\">-\\frac{\\pi}{2}\\le\\theta\\le\\pi</annotation></semantics></math></span>",
+  "$30\\,\\mathrm{m\\,s^{-1}}$": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>30</mn><mtext> </mtext><mrow><mi mathvariant=\"normal\">m</mi><mtext> </mtext><msup><mi mathvariant=\"normal\">s</mi><mrow><mo>−</mo><mn>1</mn></mrow></msup></mrow></mrow><annotation encoding=\"application/x-tex\">30\\,\\mathrm{m\\,s^{-1}}</annotation></semantics></math></span>",
+  "$1.0$": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>1.0</mn></mrow><annotation encoding=\"application/x-tex\">1.0</annotation></semantics></math></span>",
+  "$g=10\\,\\mathrm{N\\,kg^{-1}}$": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>g</mi><mo>=</mo><mn>10</mn><mtext> </mtext><mrow><mi mathvariant=\"normal\">N</mi><mtext> </mtext><mi mathvariant=\"normal\">k</mi><msup><mi mathvariant=\"normal\">g</mi><mrow><mo>−</mo><mn>1</mn></mrow></msup></mrow></mrow><annotation encoding=\"application/x-tex\">g=10\\,\\mathrm{N\\,kg^{-1}}</annotation></semantics></math></span>",
+  "$45\\,\\mathrm{m}$": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>45</mn><mtext> </mtext><mi mathvariant=\"normal\">m</mi></mrow><annotation encoding=\"application/x-tex\">45\\,\\mathrm{m}</annotation></semantics></math></span>",
+  "$125\\,\\mathrm{m}$": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>125</mn><mtext> </mtext><mi mathvariant=\"normal\">m</mi></mrow><annotation encoding=\"application/x-tex\">125\\,\\mathrm{m}</annotation></semantics></math></span>",
+  "$180\\,\\mathrm{m}$": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>180</mn><mtext> </mtext><mi mathvariant=\"normal\">m</mi></mrow><annotation encoding=\"application/x-tex\">180\\,\\mathrm{m}</annotation></semantics></math></span>",
+  "$245\\,\\mathrm{m}$": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>245</mn><mtext> </mtext><mi mathvariant=\"normal\">m</mi></mrow><annotation encoding=\"application/x-tex\">245\\,\\mathrm{m}</annotation></semantics></math></span>",
+  "$405\\,\\mathrm{m}$": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>405</mn><mtext> </mtext><mi mathvariant=\"normal\">m</mi></mrow><annotation encoding=\"application/x-tex\">405\\,\\mathrm{m}</annotation></semantics></math></span>",
+  "$4.0\\,\\mathrm{cm}$": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>4.0</mn><mtext> </mtext><mrow><mi mathvariant=\"normal\">c</mi><mi mathvariant=\"normal\">m</mi></mrow></mrow><annotation encoding=\"application/x-tex\">4.0\\,\\mathrm{cm}</annotation></semantics></math></span>",
+  "$5.0\\,\\mathrm{A}$": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>5.0</mn><mtext> </mtext><mi mathvariant=\"normal\">A</mi></mrow><annotation encoding=\"application/x-tex\">5.0\\,\\mathrm{A}</annotation></semantics></math></span>",
+  "$305\\,\\mathrm{g}$": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>305</mn><mtext> </mtext><mi mathvariant=\"normal\">g</mi></mrow><annotation encoding=\"application/x-tex\">305\\,\\mathrm{g}</annotation></semantics></math></span>",
+  "$295\\,\\mathrm{g}$": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>295</mn><mtext> </mtext><mi mathvariant=\"normal\">g</mi></mrow><annotation encoding=\"application/x-tex\">295\\,\\mathrm{g}</annotation></semantics></math></span>",
+  "$0.025\\,\\mathrm{T}$": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>0.025</mn><mtext> </mtext><mi mathvariant=\"normal\">T</mi></mrow><annotation encoding=\"application/x-tex\">0.025\\,\\mathrm{T}</annotation></semantics></math></span>",
+  "$0.050\\,\\mathrm{T}$": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>0.050</mn><mtext> </mtext><mi mathvariant=\"normal\">T</mi></mrow><annotation encoding=\"application/x-tex\">0.050\\,\\mathrm{T}</annotation></semantics></math></span>",
+  "$0.25\\,\\mathrm{T}$": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>0.25</mn><mtext> </mtext><mi mathvariant=\"normal\">T</mi></mrow><annotation encoding=\"application/x-tex\">0.25\\,\\mathrm{T}</annotation></semantics></math></span>",
+  "$0.50\\,\\mathrm{T}$": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>0.50</mn><mtext> </mtext><mi mathvariant=\"normal\">T</mi></mrow><annotation encoding=\"application/x-tex\">0.50\\,\\mathrm{T}</annotation></semantics></math></span>",
+  "$25\\,\\mathrm{T}$": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>25</mn><mtext> </mtext><mi mathvariant=\"normal\">T</mi></mrow><annotation encoding=\"application/x-tex\">25\\,\\mathrm{T}</annotation></semantics></math></span>",
+  "$50\\,\\mathrm{T}$": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>50</mn><mtext> </mtext><mi mathvariant=\"normal\">T</mi></mrow><annotation encoding=\"application/x-tex\">50\\,\\mathrm{T}</annotation></semantics></math></span>",
+  "$M_1$": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>M</mi><mn>1</mn></msub></mrow><annotation encoding=\"application/x-tex\">M_1</annotation></semantics></math></span>",
+  "$M_2$": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>M</mi><mn>2</mn></msub></mrow><annotation encoding=\"application/x-tex\">M_2</annotation></semantics></math></span>",
+  "$30^\\circ$": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msup><mn>30</mn><mo>∘</mo></msup></mrow><annotation encoding=\"application/x-tex\">30^\\circ</annotation></semantics></math></span>",
+  "$12$": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>12</mn></mrow><annotation encoding=\"application/x-tex\">12</annotation></semantics></math></span>",
+  "$23$": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>23</mn></mrow><annotation encoding=\"application/x-tex\">23</annotation></semantics></math></span>",
+  "$24$": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>24</mn></mrow><annotation encoding=\"application/x-tex\">24</annotation></semantics></math></span>"
  }
 };

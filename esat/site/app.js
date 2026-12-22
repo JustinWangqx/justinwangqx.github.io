@@ -22,12 +22,21 @@ function plot(q){
   const [x,y,w,h]=q.diagram;
   return '<span class="plot" style="aspect-ratio:'+w+'/'+h+';--ratio:'+w/h+'"><img alt="'+esc(q.alt)+'" src="'+q.image+'" style="width:'+q.size[0]/w*100+'%;left:'+(-x/w*100)+'%;top:'+(-y/h*100)+'%"></span>';
 }
+function answerText(q){
+  const choice=q.Options.find(([label])=>label===q.answer);
+  const value=choice ? (q.graphOptions?'':choice[1]) : q.answer;
+  return [value,q.extra].filter(Boolean).map(math).join(' · ')+
+    (q.answerGraph?'<img class="answerGraph" src="'+q.answerGraph+'" alt="'+esc(q.answerDiagram)+'">':'');
+}
+function answerLabel(q){
+  return q.Options.length?'　'+(q.numbered?'第 '+q.answer+' 行':q.answer):'';
+}
 function card(q){
   if(cache.has(q.id))return cache.get(q.id);
   const skipped=q.status==='skipped';
   const diagram=(q.graph||q.diagram)?'<button class="diagram" data-zoom="'+q.id+'" aria-label="放大配图">'+plot(q)+icon('zoom')+'</button>':'';
   const options=q.Options.map(([l,v])=>'<div class="choice" data-letter="'+l+'"><b>'+l+'</b><span>'+math(v)+'</span></div>').join('');
-  const answer=math(q.Options.find(pair=>pair[0]===q.answer)[1]);
+  const grid=options&&!q.graphOptions?'<div class="choices'+(q.wide?' wide':q.Options.length===5?' five':'')+'" lang="en">'+options+'</div>':'';
   const text='<div class="meta"><input type="checkbox" data-pick="'+q.id+'" aria-label="勾选 '+q.id+' 导出"><span class="badge '+q.status+'">'+icon(skipped?'skip':'wrong')+states[q.status]+'</span>'+
     '<a class="qid" href="#'+q.id+'">'+q.id+'</a>'+
     '<button class="topic" data-scope="'+q.folder+'/'+q.topic+'">'+q.topic+' · '+esc(topicName(q))+'</button>'+
@@ -35,11 +44,11 @@ function card(q){
     '<span class="spacer"></span>'+(q.difficulty?'<span class="hard">'+esc(q.difficulty)+'</span>':'')+
     (q.seconds!=null?'<span class="time">'+icon('time')+q.seconds+' s</span>':'')+
     (q.image?'<button class="photo" data-original="'+q.id+'">'+icon('photo')+'原图</button>':'')+'</div>'+
-    '<div class="question" lang="en">'+q.Question.map((s,i)=>'<p>'+math(s)+'</p>'+(i===0?diagram:'')).join('')+'</div>'+
-    '<div class="choices'+(q.Options.length===5?' five':'')+'" lang="en">'+options+'</div>'+
+    '<div class="question" lang="en">'+q.Question.map((s,i)=>'<p>'+math(s)+'</p>'+(i+1===(q.diagramAfter||1)?diagram:'')).join('')+'</div>'+grid+
     '<div class="cardfoot"><div class="source">'+[q.number,q.source].filter(Boolean).join(' · ')+(q.clipped?' <span>截图底部截断</span>':'')+'</div>'+
     '<button class="reveal" data-expand="'+q.id+'" aria-controls="answer-'+q.id+'"><span></span>'+icon('down')+'</button></div>'+
-    '<section class="solution" id="answer-'+q.id+'"><div class="answer"><strong>正确答案　'+q.answer+'</strong>'+answer+
+    '<section class="solution" id="answer-'+q.id+'"><div class="answer"><strong>正确答案'+answerLabel(q)+'</strong><span>'+answerText(q)+'</span>'+
+    (q.graphOptions&&q.chosen?'<span class="incorrect">原选项 '+esc(q.chosen)+'</span>':'')+
     '</div></section>';
   cache.set(q.id,text);
   return text;
@@ -207,7 +216,7 @@ async function printPicked(){
   if(el('withKey').checked){
     const key=document.createElement('section');
     key.className='key';
-    key.innerHTML='<h1>ESAT · 答案</h1>'+rows.map((q,i)=>'<div><b>'+(i+1)+'.　'+q.id+'　'+q.answer+'</b>'+math(q.Options.find(([l])=>l===q.answer)[1])+'</div>').join('');
+    key.innerHTML='<h1>ESAT · 答案</h1>'+rows.map((q,i)=>'<div><b>'+(i+1)+'.　'+q.id+answerLabel(q)+'</b><span>'+answerText(q)+'</span></div>').join('');
     paper.append(key);
   }
   await Promise.all([...paper.querySelectorAll('img')].map(img=>img.decode().catch(()=>{})));

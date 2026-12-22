@@ -146,6 +146,11 @@ article:has(.meta input:checked){border-color:#5f9f86}
 #confirm{color:white;background:var(--green);width:100%;padding:10px;border-radius:8px}
 #confirm:disabled{opacity:.45;cursor:default}
 .graph{display:block;margin:auto;height:210px;max-width:100%}
+.choices.wide{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(max-width:640px){.choices.wide{grid-template-columns:1fr}}
+.answerGraph{display:block;max-width:100%;width:360px;margin-top:10px}
+.key b{white-space:nowrap}
+.answer .incorrect{color:var(--rose);padding:1px 8px;border-radius:5px}
 #media .graph{height:70vh;width:100%}
 #paper{display:none}
 @media print{
